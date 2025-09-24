@@ -14,7 +14,11 @@ public class ProjectName {
         System.out.println("Hello World!");
         System.out.println("Adeu!");
         System.out.println("Adeu!");
+
         
-        
+    }
+
+    public static void prova() {
+        System.out.println("estic al mètode");
     }
 }
